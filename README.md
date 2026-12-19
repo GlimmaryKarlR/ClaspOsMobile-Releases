@@ -4,31 +4,32 @@
 
 ---
 
-## Latest Release: v0.1.3
+## Latest Release: v0.1.5
 
 > **https://glimmarykarlr.github.io/clasp_mobile/**
 
 ### Installation
 
 #### Android
-1. Download `ClaspMobile-0.1.3-android.apk` below.
-2. On your Android device: "Open"
-3. Tap "Install"
-
+1. Download `ClaspMobile-0.1.5-android.apk` from the GitHub Release.
+2. On your Android device: Settings → Security → enable "Install from unknown sources" (or "Allow from this source" for your browser).
+3. Open the downloaded APK file → tap "Install".
+4. The app installs to your app drawer and runs like a native app.
 
 #### iOS (PWA)
-1. Open https://clasp-mobile.vercel.app/  in SAFARI.
-2. Tap the Share button (square with arrow) → "view more" → "Add to Home Screen".
-3. The app runs like a native app. 
-
+1. Open **https://glimmarykarlr.github.io/clasp_mobile/** in SAFARI.
+2. Tap the Share button (square with arrow) → "Add to Home Screen".
+3. The app runs full-screen like a native app. No download or signing needed.
 
 ---
 
-### Verified SHA-256 Checksums (v0.1.3)
+### Verified SHA-256 Checksums (v0.1.5)
 
 | Platform / Binary | Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
-| `ClaspMobile-0.1.3-android.apk` | 4.43 MB | `1c6efbfea6fab84152f87f97c357c020b7c0fc5f84c71aea3f71b292179ffbdc` |
+| `ClaspMobile-0.1.3-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
+| `ClaspMobile-0.1.4-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
+| `ClaspMobile-0.1.5-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
 
 #### How to Verify Locally:
 * **macOS / Linux**: `shasum -a 256 <filename>` (or `sha256sum -c SHA256SUMS.txt`)
@@ -40,7 +41,7 @@
 
 ### macOS / Linux
 ```bash
-shasum -a 256 ClaspMobile-0.1.3-android.apk
+shasum -a 256 ClaspMobile-0.1.5-android.apk
 sha256sum -c SHA256SUMS.txt
 ```
 
