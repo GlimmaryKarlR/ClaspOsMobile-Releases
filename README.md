@@ -4,14 +4,14 @@
 
 ---
 
-## Latest Release: v0.1.5
+## Latest Release: v0.1.6
 
 > **https://glimmarykarlr.github.io/clasp_mobile/**
 
 ### Installation
 
 #### Android
-1. Download `ClaspMobile-0.1.5-android.apk` from the GitHub Release.
+1. Download `ClaspMobile-0.1.6-android.apk` from the GitHub Release.
 2. On your Android device: Settings → Security → enable "Install from unknown sources" (or "Allow from this source" for your browser).
 3. Open the downloaded APK file → tap "Install".
 4. The app installs to your app drawer and runs like a native app.
@@ -23,13 +23,14 @@
 
 ---
 
-### Verified SHA-256 Checksums (v0.1.5)
+### Verified SHA-256 Checksums (v0.1.6)
 
 | Platform / Binary | Size | SHA-256 Checksum |
 | :--- | :--- | :--- |
 | `ClaspMobile-0.1.3-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
 | `ClaspMobile-0.1.4-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
 | `ClaspMobile-0.1.5-android.apk` | 4.43 MB | `18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6` |
+| `ClaspMobile-0.1.6-android.apk` | 4.43 MB | `dab922c6564c5a706e5b53643c05756f9297d1beb2703e32cd729f28c03cea33` |
 
 #### How to Verify Locally:
 * **macOS / Linux**: `shasum -a 256 <filename>` (or `sha256sum -c SHA256SUMS.txt`)
@@ -41,7 +42,7 @@
 
 ### macOS / Linux
 ```bash
-shasum -a 256 ClaspMobile-0.1.5-android.apk
+shasum -a 256 ClaspMobile-0.1.6-android.apk
 sha256sum -c SHA256SUMS.txt
 ```
 
