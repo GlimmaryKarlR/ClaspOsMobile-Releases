@@ -3,3 +3,4 @@
 18dd81994ba7e5a80b295bc7447a4a29cdc43406677894f3bbc1460bf5ec73d6  ClaspMobile-0.1.5-android.apk
 dab922c6564c5a706e5b53643c05756f9297d1beb2703e32cd729f28c03cea33  ClaspMobile-0.1.6-android.apk
 080ae91a15dd30cb7c6112dff8b8bd17645cd9344171ec084153a6e0d4c6f543  ClaspMobile-0.1.7-android.apk
+487563a96705f31b7a5bb33efc7da49b7656dfb5390c53c11cc5a433071a460c  ClaspMobile-0.1.8-android.apk
